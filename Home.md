@@ -14,6 +14,6 @@ This is the place for solutions which were discussed in the issues
 ### miscellaneous
 [Upload video to FTP-Server](https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks/wiki/Take-a-video-and-upload-it-to-an-FTP-Server)<br>
 [mount nfs share](https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks/wiki/Mount-a-NFS-share)
-
+[set a static IP](https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks/wiki/static-IP)
 
 
