@@ -2,7 +2,7 @@
 
 This is the place for solutions which were discussed in the issues
 
-### Configuration of the stream
+### Configuration of the videostream
 [change video-resolution](https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks/wiki/change-the-resolution-of-the-video)<br>
 [runtime parameters for sectonf](https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks/wiki/Parameters-for-setconf)
 
@@ -14,5 +14,6 @@ This is the place for solutions which were discussed in the issues
 ### miscellaneous
 [Upload video to FTP-Server](https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks/wiki/Take-a-video-and-upload-it-to-an-FTP-Server)<br>
 [mount nfs share](https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks/wiki/Mount-a-NFS-share)
+
 
 
